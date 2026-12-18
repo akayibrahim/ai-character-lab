@@ -1,0 +1,64 @@
+{
+  "instagram": {
+    "handle": "your.character.account",
+    "api_version": "v27.0"
+  },
+  "character": {
+    "name": "Nova",
+    "file": "CHARACTER.md",
+    "setting": "Lisbon",
+    "subject": "she",
+    "possessive": "her",
+    "master_face": "refs/master_face.png",
+    "prefix": "a photo of novawoman with dark brown eyes and short black curly hair, ",
+    "suffix": ", candid phone photo, natural skin texture, realistic",
+    "cast": {
+      "Ana": "her friend Ana, a tall woman with a long red braid, freckles and pale skin",
+      "Tomas": "her friend Tomas, a man with a shaved head, a grey beard and black glasses"
+    }
+  },
+  "lora": {
+    "path": "lora/novawoman_v1.safetensors",
+    "scale": 1.1,
+    "model": "mflux-community/z-image-turbo-mflux-q8",
+    "steps": 8
+  },
+  "mflux_python": "~/.local/share/uv/tools/mflux/bin/python",
+  "gpu_yield_pattern": "",
+  "schedule": {
+    "slots": [
+      [
+        1,
+        "19:00"
+      ],
+      [
+        3,
+        "19:00"
+      ],
+      [
+        5,
+        "12:00"
+      ],
+      [
+        6,
+        "18:30"
+      ]
+    ]
+  },
+  "plan": {
+    "model": "opus",
+    "min_reels": 3,
+    "language": "English",
+    "moods": [
+      "night",
+      "sea",
+      "cosy",
+      "city"
+    ]
+  },
+  "notify": {
+    "prefix": "🤖 "
+  },
+  "claude_cli": "claude",
+  "keep_image_metadata": false
+}

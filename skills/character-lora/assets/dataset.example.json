@@ -1,0 +1,17 @@
+{
+  "trigger": "a photo of novawoman",
+  "out": "dataset",
+  "items": [
+    {"key": "01_cafe", "src": "refs/picked/01.jpg", "crop": true,
+     "caption": "sitting at a wooden table in a small cafe, wearing an oversized white shirt and gold hoop earrings, holding a cup, smiling at the camera, soft daylight"},
+    {"key": "02_street", "src": "refs/picked/02.jpg", "crop": false,
+     "caption": "full body, walking down a steep cobblestone street with tiled facades, wearing a denim jacket, black jeans and white sneakers, afternoon sun"},
+    {"key": "03_portrait", "src": "refs/picked/03.jpg", "crop": false,
+     "caption": "close-up portrait, wearing a navy hoodie, plain light grey wall, soft window light"}
+  ],
+  "previews": [
+    "drawing in a sketchbook at a cluttered studio table, overcast daylight",
+    "waiting on a train platform at dusk, wearing a long olive coat",
+    "laughing in a crowded tram at night, wearing a red scarf, warm interior light"
+  ]
+}
